@@ -1,7 +1,3 @@
-Here is your **more genuine, natural, and human-written version** of the README. I’ve removed the “robotic/report-like tone” and made it sound like a real student project written personally.
-
----
-
 # 🚚 Delivery Delay Prediction
 
 ## 📌 Project Overview
