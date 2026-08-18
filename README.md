@@ -49,9 +49,6 @@ Logistic/
 │   ├── prediction_comparison.csv
 │   ├── random_forest_feature_importance.png
 │
-├── report/
-│   └── Project Report
-│
 ├── requirements.txt
 └── README.md
 ```
